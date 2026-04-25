@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio — Cosmas Sikuku</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&amp;family=Syne:wght@400;500;700;800&amp;family=DM+Mono:wght@300;400;500&amp;display=swap" rel="stylesheet"/>
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<div id="cur"></div>
+<div id="cur-r"></div>
+<!-- NAV -->
+<nav>
+<div class="nav-logo">COSMAS<span>.</span>SIKUKU</div>
+<ul class="nav-links">
+<li><a class="active" href="#hero">Home</a></li>
+<li><a href="#about">About Me</a></li>
+<li><a href="#work">Projects</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<button class="nav-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact me</button>
+</nav>
+<!-- HERO -->
+<section id="hero">
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+<div class="hero-left fi">
+<div class="hero-hello">Hello, I Am</div>
+<h1 class="hero-name">
+<span class="first">COSMAS</span>
+<span class="last">SIKUKU</span>
+</h1>
+<div class="hero-role">Graphic Designer &amp; Motion Artist</div>
+<p class="hero-bio">
+      Based in <strong>Dubai, UAE</strong>. I craft bold brand identities, immersive motion graphics, and animated experiences that refuse to be ignored. Passionate about turning ideas into <strong>visual stories</strong> that leave a mark.
+    </p>
+<div class="hero-btns">
+<a class="btn-lime" href="#work">View Projects</a>
+<a class="btn-ghost" href="#contact">Hire Me</a>
+</div>
+<div class="hero-stats">
+<div class="stat-pill fi fi-d1">
+<span class="stat-num">6+</span>
+<span class="stat-lbl">Years of Experience</span>
+</div>
+<div class="stat-pill fi fi-d2">
+<span class="stat-num">100+</span>
+<span class="stat-lbl">Completed Projects</span>
+</div>
+<div class="stat-pill fi fi-d3">
+<span class="stat-num">40+</span>
+<span class="stat-lbl">Happy Clients</span>
+</div>
+</div>
+</div>
+<!-- HERO PHOTO -->
+<div class="hero-right fi fi-d2">
+<div class="photo-wrap">
+<div class="ring-outer"></div>
+<div class="ring-dots"></div>
+<div class="photo-glow"></div>
+<div class="photo-circle-bg"></div>
+<div class="photo-placeholder" style="background:transparent;border:none;">
+<img src="assets/images/image_1.png" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;"/>
+</div>
+<!-- Floating badges -->
+<div class="badge badge-1">
+<div class="badge-icon" style="background:rgba(184,255,0,.15)">✦</div>
+<div class="badge-text">
+<div>Available Now</div>
+<div class="badge-sub">Open to projects</div>
+</div>
+</div>
+<div class="badge badge-2">
+<div class="badge-icon" style="background:rgba(0,229,255,.12)">▶</div>
+<div class="badge-text">
+<div>Motion &amp; Design</div>
+<div class="badge-sub">After Effects · C4D</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TICKER -->
+<div class="ticker">
+<div class="tick-inner">
+<span class="tick-item">Brand Identity <span class="tick-sep">✦</span></span>
+<span class="tick-item">Motion Graphics <span class="tick-sep">✦</span></span>
+<span class="tick-item">3D Animation <span class="tick-sep">✦</span></span>
+<span class="tick-item">UI Animation <span class="tick-sep">✦</span></span>
+<span class="tick-item">Visual Storytelling <span class="tick-sep">✦</span></span>
+<span class="tick-item">Illustration <span class="tick-sep">✦</span></span>
+<span class="tick-item">Brand Identity <span class="tick-sep">✦</span></span>
+<span class="tick-item">Motion Graphics <span class="tick-sep">✦</span></span>
+<span class="tick-item">3D Animation <span class="tick-sep">✦</span></span>
+<span class="tick-item">UI Animation <span class="tick-sep">✦</span></span>
+<span class="tick-item">Visual Storytelling <span class="tick-sep">✦</span></span>
+<span class="tick-item">Illustration <span class="tick-sep">✦</span></span>
+</div>
+</div>
+<!-- WORK -->
+<section id="work">
+<div class="sec-header fi">
+<div>
+<div class="sec-eyebrow">Selected Work</div>
+<h2 class="sec-title">Recent<br/>Projects</h2>
+</div>
+<a class="btn-ghost" href="#">View All →</a>
+</div>
+<!-- Filter tabs -->
+<div class="filter-tabs fi">
+<button class="ftab active" data-filter="all">All</button>
+<button class="ftab" data-filter="Brand Identity">Brand Identity</button>
+<button class="ftab" data-filter="Motion Graphics">Motion Graphics</button>
+<button class="ftab" data-filter="3D Animation">3D Animation</button>
+<button class="ftab" data-filter="UI Animation">UI Animation</button>
+<button class="ftab" data-filter="Illustration">Illustration</button>
+</div>
+<div class="projects-grid fi" id="projGrid">
+<!-- Card 1 -->
+<div class="proj" data-cat="Brand Identity">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-1">
+<img src="assets/images/image_2.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Brand Identity</div><div class="proj-num">#01</div></div>
+<div class="proj-name">The Sharks</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Esports team brand identity featuring an aggressive shield mascot and bold typography.</div>
+<div class="proj-tools">
+<span class="tool-chip">Illustrator</span>
+<span class="tool-chip">Photoshop</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-1','hint-1')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="proj" data-cat="Motion Graphics">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-2">
+<img src="assets/images/image_3.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Motion Graphics</div><div class="proj-num">#02</div></div>
+<div class="proj-name">Predator Gaming</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Dark-themed gaming logo with a ferocious panther mascot and polished chrome finishes.</div>
+<div class="proj-tools">
+<span class="tool-chip">After Effects</span>
+<span class="tool-chip">Premiere Pro</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-2','hint-2')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="proj" data-cat="3D Animation">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-3">
+<img src="assets/images/image_4.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">3D Animation</div><div class="proj-num">#03</div></div>
+<div class="proj-name">Cash Gekko</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Finance brand mascot logo — friendly gecko character in a business suit holding cash.</div>
+<div class="proj-tools">
+<span class="tool-chip">Cinema 4D</span>
+<span class="tool-chip">Blender</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-3','hint-3')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="proj" data-cat="UI Animation">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-4">
+<img src="assets/images/image_5.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">UI Animation</div><div class="proj-num">#04</div></div>
+<div class="proj-name">ZutiGang</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Streetwear-inspired logo with a mischievous devil emoji mascot and explosive energy.</div>
+<div class="proj-tools">
+<span class="tool-chip">Figma</span>
+<span class="tool-chip">Lottie</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-4','hint-4')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="proj" data-cat="Illustration">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-5">
+<img src="assets/images/image_6.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Illustration</div><div class="proj-num">#05</div></div>
+<div class="proj-name">Ice Tea Branding</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Bold circular emblem for a beverage brand with illustrated can and fresh leaf motifs.</div>
+<div class="proj-tools">
+<span class="tool-chip">Illustrator</span>
+<span class="tool-chip">Procreate</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-5','hint-5')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="proj" data-cat="Brand Identity">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-6">
+<img src="assets/images/image_7.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Brand Identity</div><div class="proj-num">#06</div></div>
+<div class="proj-name">Beys Karina</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Fun chimp mascot logo with a dynamic fist-pump pose and gradient wordmark.</div>
+<div class="proj-tools">
+<span class="tool-chip">Illustrator</span>
+<span class="tool-chip">Figma</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-6','hint-6')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="proj" data-cat="Motion Graphics">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-7">
+<img src="assets/images/image_8.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Motion Graphics</div><div class="proj-num">#07</div></div>
+<div class="proj-name">King Kong</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Powerful gorilla mascot for an esports team set on a carbon-textured dark background.</div>
+<div class="proj-tools">
+<span class="tool-chip">After Effects</span>
+<span class="tool-chip">Cinema 4D</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-7','hint-7')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 8 -->
+<div class="proj" data-cat="3D Animation">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-8">
+<img src="assets/images/image_9.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">3D Animation</div><div class="proj-num">#08</div></div>
+<div class="proj-name">Logicom Retro Phone</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Premium product visualization of a retro-modern cordless phone with studio lighting.</div>
+<div class="proj-tools">
+<span class="tool-chip">Blender</span>
+<span class="tool-chip">After Effects</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-8','hint-8')" style="display:none" type="file"/></label>
+</div>
+</div>
+<!-- Card 9 -->
+<div class="proj" data-cat="Illustration">
+<div class="proj-thumb">
+<div class="proj-img-wrap" id="wrap-9">
+<img src="assets/images/image_10.jpg" style="width:100%;height:100%;object-fit:cover;display:block;position:absolute;inset:0;"/>
+</div>
+<div class="proj-overlay"><div class="proj-arrow">↗</div></div>
+</div>
+<div class="proj-info">
+<div class="proj-top"><div class="proj-tag">Illustration</div><div class="proj-num">#09</div></div>
+<div class="proj-name">Sprite Fresh Lemon</div>
+<div style="font-size:.78rem;color:var(--muted);line-height:1.6;margin:.3rem 0 .5rem;">Bold beverage campaign poster with typographic layout, fresh lemons and mint accents.</div>
+<div class="proj-tools">
+<span class="tool-chip">Illustrator</span>
+<span class="tool-chip">Photoshop</span>
+</div>
+<label class="proj-upload-btn">⬆ Upload Image<input accept="image/*" onchange="loadImg(this,'wrap-9','hint-9')" style="display:none" type="file"/></label>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section id="about">
+<div class="about-photo-wrap fi">
+<div class="about-frame" style="overflow:hidden;background:transparent;">
+<img src="assets/images/image_11.png" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;"/>
+</div>
+<div class="about-accent">
+<div class="a-num">8+</div>
+<div class="a-lbl">Years crafting bold visuals</div>
+</div>
+</div>
+<div class="about-content fi fi-d2">
+<div class="sec-eyebrow">About Me</div>
+<h2 class="sec-title">The Mind<br/>Behind</h2>
+<p>I'm a <strong>graphic designer and motion artist</strong> obsessed with creating work that stops the scroll. Based in Dubai, I collaborate with brands worldwide to build visual identities that are bold, expressive, and impossible to ignore.</p>
+<p>My work lives at the intersection of <strong>strategic thinking and visual craft</strong> — where every frame, shape, and transition is intentional. From brand identities to full-scale animated campaigns, I bring ideas to life with energy and precision.</p>
+<div class="skills">
+<span class="sk">After Effects</span>
+<span class="sk">Cinema 4D</span>
+<span class="sk">Illustrator</span>
+<span class="sk">Photoshop</span>
+<span class="sk">Figma</span>
+<span class="sk">Premiere Pro</span>
+<span class="sk">Blender</span>
+<span class="sk">Lottie</span>
+</div>
+</div>
+</section>
+<!-- SERVICES -->
+<section id="services">
+<div class="fi">
+<div class="sec-eyebrow">What I Offer</div>
+<h2 class="sec-title">Services</h2>
+</div>
+<div class="srv-grid fi">
+<div class="srv"><div class="srv-num">01</div><div class="srv-ico">✦</div><div class="srv-name">Brand Identity</div><div class="srv-desc">Logo systems, visual guidelines, typography, and color — everything that makes a brand unmistakable.</div></div>
+<div class="srv"><div class="srv-num">02</div><div class="srv-ico">▶</div><div class="srv-name">Motion Graphics</div><div class="srv-desc">From explainer animations to full broadcast packages — kinetic visuals that communicate and captivate.</div></div>
+<div class="srv"><div class="srv-num">03</div><div class="srv-ico">◆</div><div class="srv-name">3D Animation</div><div class="srv-desc">Product visualizations, abstract 3D worlds, and immersive sequences that push what's possible.</div></div>
+<div class="srv"><div class="srv-num">04</div><div class="srv-ico">⬡</div><div class="srv-name">UI/UX Animation</div><div class="srv-desc">Micro-interactions, transitions, and Lottie files that make digital products feel alive and premium.</div></div>
+<div class="srv"><div class="srv-num">05</div><div class="srv-ico">★</div><div class="srv-name">Social Content</div><div class="srv-desc">Scroll-stopping animated content for Instagram, TikTok, and YouTube — designed for each platform.</div></div>
+<div class="srv"><div class="srv-num">06</div><div class="srv-ico">◉</div><div class="srv-name">Creative Direction</div><div class="srv-desc">Big-picture thinking for campaigns, launches, and brand rollouts — from concept to final delivery.</div></div>
+</div>
+</section>
+<!-- TESTIMONIALS -->
+<section id="testi">
+<div class="fi">
+<div class="sec-eyebrow">Client Love</div>
+<h2 class="sec-title">What They Say</h2>
+</div>
+<div class="testi-grid fi">
+<div class="tc"><div class="tc-q">"</div><p class="tc-text">Absolutely transformed our brand. The motion work for our launch campaign exceeded every expectation — bold, on-brand, and generated incredible engagement.</p><div class="tc-who"><div class="tc-av av1">SR</div><div><div class="tc-name">Sara Rahman</div><div class="tc-role">CMO, Nova Tech</div></div></div></div>
+<div class="tc"><div class="tc-q">"</div><p class="tc-text">The festival visuals were fire. We needed something that matched our energy — they delivered a full visual world: identity, motion, social, stage graphics, everything.</p><div class="tc-who"><div class="tc-av av2">DK</div><div><div class="tc-name">Daniel Khoury</div><div class="tc-role">Director, Pulse Festival</div></div></div></div>
+<div class="tc"><div class="tc-q">"</div><p class="tc-text">Our app's onboarding animations went from meh to wow overnight. Users comment on how smooth and premium the experience feels. Worth every dirham.</p><div class="tc-who"><div class="tc-av av3">ML</div><div><div class="tc-name">Mia Laurent</div><div class="tc-role">Head of Product, Flow App</div></div></div></div>
+</div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+<div class="contact-left fi">
+<div class="sec-eyebrow">Get in Touch</div>
+<h2 class="sec-title">Let's Create<br/>Together</h2>
+<p>Whether you have a brief or just a spark of an idea — I'd love to hear about your project. Let's build something that turns heads.</p>
+<div class="cinfo">
+<div class="ci"><span class="ci-dot"></span><span>0528109924</span></div>
+<div class="ci"><span class="ci-dot"></span><span>hello@johndoe.com</span></div>
+<div class="ci"><span class="ci-dot"></span><span>Dubai, UAE — Available Worldwide</span></div>
+<div class="ci"><span class="ci-dot"></span><span>Open to Freelance &amp; Collaborations</span></div>
+</div>
+</div>
+<div class="cform fi fi-d2">
+<div class="fg"><label>Your Name</label><input placeholder="Alex Johnson" type="text"/></div>
+<div class="fg"><label>Email</label><input placeholder="alex@company.com" type="email"/></div>
+<div class="fg"><label>Project Type</label>
+<select><option>Brand Identity</option><option>Motion Graphics</option><option>3D Animation</option><option>UI Animation</option><option>Social Content</option><option>Creative Direction</option><option>Other</option></select>
+</div>
+<div class="fg"><label>Tell me about your project</label><textarea placeholder="What are you building? What's the vibe? Any deadlines?"></textarea></div>
+<button class="csub">Send Message →</button>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="f-logo">COSMAS.SIKUKU</div>
+<div class="f-copy">© 2025 Cosmas Sikuku — All rights reserved</div>
+<div class="f-links">
+<a href="#">Behance</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Dribbble</a>
+</div>
+</footer>
+
+<script defer src="js/main.js"></script></body>
+</html>
